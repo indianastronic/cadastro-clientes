@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Sistema de Cadastro de Clientes</h1>
+
+        <section class="form-section">
+            <form id="clientForm">
+                <input type="text" id="name" data-index="new" placeholder="Nome" required>
+                <input type="email" id="email" placeholder="E-mail" required>
+                <input type="tel" id="telefone" placeholder="Telefone" required>
+                <button type="button" id="btnSalvar">Cadastrar</button>
+            </form>
+        </section>
+
+        <hr>
+
+        <section class="table-section">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Email</th>
+                        <th>Telefone</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                </tbody>
+            </table>
+        </section>
+    </div>
+    <script src="/js/script.js"></script>
+</body>
+</html>
